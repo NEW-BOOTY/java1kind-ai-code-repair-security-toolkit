@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — Code Repair{% endblock %}
+{% block content %}
+<div class="page-title">🔧 Code Repair & Security Dashboard</div>
+<div class="stat-grid">
+  <div class="stat-card"><div class="stat-val">{{repos}}</div><div class="stat-lbl">Repositories</div></div>
+  <div class="stat-card"><div class="stat-val" style="color:var(--danger)">{{critical}}</div><div class="stat-lbl">Critical</div></div>
+  <div class="stat-card"><div class="stat-val" style="color:var(--warn)">{{high}}</div><div class="stat-lbl">High</div></div>
+  <div class="stat-card"><div class="stat-val">{{open_f}}</div><div class="stat-lbl">Open</div></div>
+</div>
+<div class="card">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.75rem">
+    <h2 style="font-size:.82rem;color:var(--text3);text-transform:uppercase;letter-spacing:.07em">Recent Repositories</h2>
+    <a href="{{ url_for('main.repositories') }}" class="btn btn-primary">+ Add Repository</a>
+  </div>
+  {% if recent %}<table><thead><tr><th>Name</th><th>Path</th><th>Findings</th><th>Critical</th><th>Status</th><th></th></tr></thead><tbody>
+  {% for r in recent %}<tr>
+    <td style="font-weight:600;color:var(--text)">{{r.name}}</td>
+    <td style="font-family:monospace;font-size:.72rem;color:var(--text3)">{{r.path[:40]}}{% if r.path|length > 40 %}…{% endif %}</td>
+    <td>{{r.total_findings}}</td>
+    <td><span style="color:var(--danger);font-weight:700">{{r.critical}}</span></td>
+    <td><span class="badge {{'badge-green' if r.status=='scanned' else 'badge-gray'}}">{{r.status}}</span></td>
+    <td><a href="{{ url_for('main.repo_detail', rid=r.id) }}" class="btn btn-secondary" style="font-size:.7rem;padding:.2rem .6rem">View →</a></td>
+  </tr>{% endfor %}</tbody></table>
+  {% else %}<p style="color:var(--text3);font-size:.82rem">No repos yet. <a href="{{ url_for('main.repositories') }}" style="color:var(--accent)">Add a repository to scan →</a></p>{% endif %}
+</div>
+{% endblock %}

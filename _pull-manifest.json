@@ -1,0 +1,136 @@
+{
+  "remote": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY",
+  "files": [
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/CHANGELOG.md",
+      "listed_size": 507,
+      "written_size": 507
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/INSTALL.md",
+      "listed_size": 542,
+      "written_size": 542
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/LICENSE.md",
+      "listed_size": 402,
+      "written_size": 402
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/QUICKSTART.md",
+      "listed_size": 605,
+      "written_size": 605
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/README.md",
+      "listed_size": 221,
+      "written_size": 221
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/SECURITY.md",
+      "listed_size": 594,
+      "written_size": 594
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/START-HERE.md",
+      "listed_size": 739,
+      "written_size": 739
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/SUPPORT.md",
+      "listed_size": 661,
+      "written_size": 661
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/VERSION",
+      "listed_size": 6,
+      "written_size": 6
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/install.sh",
+      "listed_size": 660,
+      "written_size": 660
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/migrations/001_initial.sql",
+      "listed_size": 223,
+      "written_size": 223
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/requirements.txt",
+      "listed_size": 186,
+      "written_size": 186
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/src/app.py",
+      "listed_size": 9536,
+      "written_size": 9536
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/src/core/code_repair.py",
+      "listed_size": 28815,
+      "written_size": 28815
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/src/templates/base.html",
+      "listed_size": 3953,
+      "written_size": 3953
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/src/templates/dashboard.html",
+      "listed_size": 2022,
+      "written_size": 2022
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/src/templates/list.html",
+      "listed_size": 2671,
+      "written_size": 2671
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/src/templates/login.html",
+      "listed_size": 850,
+      "written_size": 850
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/src/templates/repo_detail.html",
+      "listed_size": 3403,
+      "written_size": 3403
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/src/templates/repositories.html",
+      "listed_size": 2142,
+      "written_size": 2142
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/src/templates/setup.html",
+      "listed_size": 1011,
+      "written_size": 1011
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/start.sh",
+      "listed_size": 798,
+      "written_size": 798
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/status.sh",
+      "listed_size": 424,
+      "written_size": 424
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/stop.sh",
+      "listed_size": 378,
+      "written_size": 378
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/tests/test_code_repair.py",
+      "listed_size": 9809,
+      "written_size": 9809
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/03-AI-CODE-REPAIR-SECURITY/uninstall.sh",
+      "listed_size": 409,
+      "written_size": 409
+    }
+  ],
+  "skipped": []
+}

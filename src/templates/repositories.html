@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Repositories{% endblock %}
+{% block content %}
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.1rem">
+  <div class="page-title" style="margin:0">📁 Repositories</div>
+  <button class="btn btn-primary" onclick="document.getElementById('add-modal').classList.add('open')">+ Add Repository</button>
+</div>
+{% if repos %}<table><thead><tr><th>Name</th><th>Path</th><th>Findings</th><th>Critical/High</th><th>Status</th><th></th></tr></thead><tbody>
+{% for r in repos %}<tr>
+  <td style="font-weight:600;color:var(--text)">{{r.name}}</td>
+  <td style="font-family:monospace;font-size:.72rem;color:var(--text3)">{{r.path[:45]}}{% if r.path|length>45%}…{% endif %}</td>
+  <td>{{r.total_findings}}</td>
+  <td><span style="color:var(--danger)">{{r.critical}}</span> / <span style="color:var(--warn)">{{r.high}}</span></td>
+  <td><span class="badge {{'badge-green' if r.status=='scanned' else 'badge-gray'}}">{{r.status}}</span></td>
+  <td><a href="{{ url_for('main.repo_detail', rid=r.id) }}" class="btn btn-secondary" style="font-size:.7rem;padding:.2rem .6rem">Open →</a></td>
+</tr>{% endfor %}</tbody></table>
+{% else %}<div class="card"><p style="color:var(--text3)">No repositories. Add a local project path to scan.</p></div>{% endif %}
+<div class="modal-bg" id="add-modal" onclick="if(event.target===this)this.classList.remove('open')">
+<div class="modal"><div style="display:flex;justify-content:space-between;margin-bottom:1rem"><h3>Add Repository</h3><button onclick="document.getElementById('add-modal').classList.remove('open')" style="background:none;border:none;color:var(--text3);font-size:1.2rem;cursor:pointer">×</button></div>
+<form method="POST"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<div class="field"><label>Repository Name *</label><input name="name" required></div>
+<div class="field"><label>Local Path *</label><input name="path" required placeholder="/path/to/your/project"></div>
+<button type="submit" class="btn btn-primary" style="width:100%">Add Repository</button>
+</form></div></div>
+{% endblock %}
